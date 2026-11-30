@@ -5,7 +5,7 @@
     "morning": {
       "n_items": 60,
       "cycle": 4,
-      "cursor": 46,
+      "cursor": 47,
       "order": [
         6,
         33,
@@ -72,7 +72,7 @@
     "noon": {
       "n_items": 56,
       "cycle": 5,
-      "cursor": 6,
+      "cursor": 7,
       "order": [
         51,
         25,
@@ -135,7 +135,7 @@
     "night": {
       "n_items": 58,
       "cycle": 4,
-      "cursor": 54,
+      "cursor": 55,
       "order": [
         48,
         43,
